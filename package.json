@@ -1,6 +1,6 @@
 {
   "name": "schema-guardian",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Smart schema validation and data transformation for resilient API handling",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
